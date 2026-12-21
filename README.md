@@ -20,3 +20,7 @@ Each CSV row is a full match update with an explicit observation time. For a giv
 ## Next development milestone
 
 Validate the full Série A tiebreak rules and backtest forecast calibration on historical seasons. Add a live source adapter once source access is confirmed, then use the remaining fixture list to estimate title and relegation probabilities.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
